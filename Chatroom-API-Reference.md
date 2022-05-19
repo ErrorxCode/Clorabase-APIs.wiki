@@ -26,7 +26,7 @@ A successful response will return the **admin id** of the room.
 | `user`      | `string` | **Required**. Username of the person joining the room |
 
 If failed, the connection would not be made and an error code will be returned. Possibility
-is that you might be joining a room that does not exist.
+is that you might be joining a room that does not exist or an user already exist with such name.
 
 #### Delete room / kick memeber
 ```http
