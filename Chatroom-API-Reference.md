@@ -17,7 +17,7 @@ A successful response will return the **admin id** of the room.
 #### Join room
 
 ```HTTP
-  Websocket wss://clorabase.herokuapp.com/chat/:room/join
+  Websocket wss://clorabase.herokuapp.com/chat/join
 ```
 
 | Parameter | Type     | Description                       |
@@ -27,6 +27,8 @@ A successful response will return the **admin id** of the room.
 
 If failed, the connection would not be made and an error code will be returned. Possibility
 is that you might be joining a room that does not exist or an user already exist with such name.
+
+**Note : To send message to perticular user, use the formate :** `[PM:username] YOUR_MESSAGE_HERE`
 
 #### Delete room / kick memeber
 ```http
